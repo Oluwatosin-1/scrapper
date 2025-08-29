@@ -20,8 +20,8 @@ except ImportError as e:
 
 # Configuration
 CONFIG = {
-    'base_url': 'https://www.hsc.co.ke',  # Override via CLI
-    'output_root': 'wp_clone_output',  # Override via CLI
+    'base_url': 'https://readdy.ai/viewer/readdy-nextjs-v1-prod/d890134be59758',  # Override via CLI
+    'output_root': 'Forrl',  # Override via CLI
     'max_pages': 10000,  # Maximum pages to prevent infinite loops
     'timeout': 15,  # HTTP request timeout (seconds)
     'max_concurrent': 10,  # Concurrent downloads

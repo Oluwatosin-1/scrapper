@@ -3629,3 +3629,35 @@
 2025-06-19 15:48:08,376 - INFO - Saved page: wp_clone/casestudy-systems/video-surveillance-cctv/index.html
 2025-06-19 15:48:10,128 - INFO - Generated WXR XML file: wp_clone/wordpress_export.xml
 2025-06-19 15:48:10,245 - INFO - Completed! Crawled 125 resources.
+2025-08-21 18:14:24,894 - WARNING - Failed to fetch sitemap https://readdy.ai/viewer/readdy-nextjs-v1-prod/d890134be59758/sitemap.xml: 
+2025-08-21 18:15:28,969 - INFO - Fetching: https://readdy.ai/viewer/readdy-nextjs-v1-prod/d890134be59758
+2025-08-21 18:15:29,999 - INFO - Fetching: https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-content/themes/
+2025-08-21 18:15:30,029 - INFO - Fetching: https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-content/plugins/
+2025-08-21 18:15:30,029 - INFO - Fetching: https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-admin/
+2025-08-21 18:15:30,030 - INFO - Fetching: https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-includes/
+2025-08-21 18:15:30,030 - INFO - Fetching: https://readdy.ai/viewer/readdy-nextjs-v1-prod/index.php
+2025-08-21 18:15:30,030 - INFO - Fetching: https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-blog-header.php
+2025-08-21 18:15:43,882 - ERROR - Failed to fetch https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-includes/: Cannot connect to host readdy.ai:443 ssl:default [nodename nor servname provided, or not known]
+2025-08-21 18:15:45,060 - ERROR - Failed to fetch https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-content/plugins/: Cannot connect to host readdy.ai:443 ssl:default [nodename nor servname provided, or not known]
+2025-08-21 18:15:45,061 - ERROR - Failed to fetch https://readdy.ai/viewer/readdy-nextjs-v1-prod/index.php: Cannot connect to host readdy.ai:443 ssl:default [nodename nor servname provided, or not known]
+2025-08-21 18:15:45,061 - ERROR - Failed to fetch https://readdy.ai/viewer/readdy-nextjs-v1-prod/d890134be59758: Cannot connect to host readdy.ai:443 ssl:default [nodename nor servname provided, or not known]
+2025-08-21 18:15:45,061 - ERROR - Failed to fetch https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-admin/: Cannot connect to host readdy.ai:443 ssl:default [nodename nor servname provided, or not known]
+2025-08-21 18:15:45,062 - ERROR - Failed to fetch https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-blog-header.php: Cannot connect to host readdy.ai:443 ssl:default [nodename nor servname provided, or not known]
+2025-08-21 18:15:45,086 - ERROR - Failed to fetch https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-content/themes/: Cannot connect to host readdy.ai:443 ssl:default [nodename nor servname provided, or not known]
+2025-08-21 18:15:45,535 - INFO - Completed! Crawled 7 resources.
+2025-08-21 23:14:10,751 - WARNING - Failed to fetch sitemap https://readdy.ai/viewer/readdy-nextjs-v1-prod/d890134be59758/sitemap.xml: 
+2025-08-21 23:14:12,632 - INFO - Fetching: https://readdy.ai/viewer/readdy-nextjs-v1-prod/d890134be59758
+2025-08-21 23:14:12,633 - INFO - Fetching: https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-content/themes/
+2025-08-21 23:14:12,633 - INFO - Fetching: https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-content/plugins/
+2025-08-21 23:14:12,633 - INFO - Fetching: https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-admin/
+2025-08-21 23:14:12,634 - INFO - Fetching: https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-includes/
+2025-08-21 23:14:12,634 - INFO - Fetching: https://readdy.ai/viewer/readdy-nextjs-v1-prod/index.php
+2025-08-21 23:14:12,635 - INFO - Fetching: https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-blog-header.php
+2025-08-21 23:14:13,372 - ERROR - Failed to fetch https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-admin/: 400, message='Bad Request', url='https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-admin/'
+2025-08-21 23:14:13,464 - ERROR - Failed to fetch https://readdy.ai/viewer/readdy-nextjs-v1-prod/index.php: 400, message='Bad Request', url='https://readdy.ai/viewer/readdy-nextjs-v1-prod/index.php'
+2025-08-21 23:14:13,508 - ERROR - Failed to fetch https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-blog-header.php: 400, message='Bad Request', url='https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-blog-header.php'
+2025-08-21 23:14:13,533 - ERROR - Failed to fetch https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-includes/: 400, message='Bad Request', url='https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-includes/'
+2025-08-21 23:14:13,553 - ERROR - Failed to fetch https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-content/plugins/: 400, message='Bad Request', url='https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-content/plugins/'
+2025-08-21 23:14:13,781 - ERROR - Failed to fetch https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-content/themes/: 400, message='Bad Request', url='https://readdy.ai/viewer/readdy-nextjs-v1-prod/wp-content/themes/'
+2025-08-21 23:14:27,749 - ERROR - Failed to fetch https://readdy.ai/viewer/readdy-nextjs-v1-prod/d890134be59758: 
+2025-08-21 23:14:27,768 - INFO - Completed! Crawled 7 resources.
