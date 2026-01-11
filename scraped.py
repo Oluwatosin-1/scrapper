@@ -12,6 +12,8 @@ try:
     from bs4 import BeautifulSoup
     import xml.etree.ElementTree as ET
     import aiofiles
+import utils.transport
+import utils.session
 except ImportError as e:
     print(f"Missing dependency: {e.name}. Install with `pip install requests beautifulsoup4 aiohttp aiofiles`", file=sys.stderr)
     sys.exit(1)
